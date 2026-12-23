@@ -18,3 +18,9 @@ if ('serviceWorker' in navigator) {
       .catch(function (e) { console.info('Çevrimdışı kopya hazırlanamadı', e); });
   });
 }
+
+// İzin verilmeyen bir adrese bağlanılırsa adı saklanır: OneDrive yeni bir
+// adres kullanmaya başlarsa hata yazısında görünür.
+document.addEventListener('securitypolicyviolation', function (e) {
+  if (e.effectiveDirective === 'connect-src') window.isgEngellenen = e.blockedURI;
+});
