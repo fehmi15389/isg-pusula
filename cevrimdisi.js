@@ -4,7 +4,7 @@
 'use strict';
 
 // araclar/web_derle.sh doldurur.
-const SURUM = '2.10.0+29';
+const SURUM = '2.10.1+30';
 const DOSYALAR = ["acilis.js", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/assets/fonts/NotoSans-Bold.ttf", "assets/assets/fonts/NotoSans-Regular.ttf", "assets/assets/logo.png", "assets/assets/veri/adresler.json", "assets/assets/veri/claude_proje_talimati.txt", "assets/assets/veri/firma_sablonu.xlsx", "assets/fonts/MaterialIcons-Regular.otf", "assets/fonts/fallback/Roboto-Regular.ttf", "assets/packages/flutter_local_notifications_web/web/notifications_service_worker.js", "assets/packages/flutter_map/lib/assets/flutter_map_logo.png", "assets/packages/flutter_map/lib/assets/fonts/icons/AttributionLayerInfoIcons.ttf", "assets/packages/material_ui/shaders/ink_sparkle.frag", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "canvaskit/chromium/canvaskit.js", "canvaskit/chromium/canvaskit.wasm", "favicon.png", "flutter.js", "flutter_bootstrap.js", "icons/Icon-192.png", "icons/Icon-512.png", "icons/Icon-maskable-192.png", "icons/Icon-maskable-512.png", "index.html", "main.dart.js", "manifest.json", "pdfjs/pdf.min.mjs", "pdfjs/pdf.worker.min.mjs", "sqflite_sw.js", "sqlite3.wasm", "version.json"];
 
 const ONEK = 'isg-pusula-';
