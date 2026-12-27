@@ -33879,7 +33879,7 @@ for(;;)switch(s){case 0:j=A.bJb(e)
 if(j!=null){A.bZ(a,j)
 s=1
 break}s=3
-return A.e(A.dZ(a,"Firma konumu kaydedilsin mi?",f+"\n\nSapma pay\u0131 yakla\u015f\u0131k "+A.bCg(e)+".","Kaydet","Vazge\xe7"),$async$y9)
+return A.e(A.dZ(a,"Firma konumu kaydedilsin mi?",f+"\n\nSapma pay\u0131 yakla\u015f\u0131k "+A.bCg(e)+".","Kaydet","Vazge\xe7",null),$async$y9)
 case 3:if(!h){s=1
 break}p=b.a
 o=t.u
@@ -33950,7 +33950,7 @@ d=e.ga1z().length
 if(d===0){A.bZ(a,"\xd6nce firmalar\u0131n il ve il\xe7esini yaz\u0131n.")
 s=1
 break}s=3
-return A.e(A.dZ(a,""+d+" firman\u0131n yakla\u015f\u0131k konumu bulunsun mu?",'Haritaya mahallesinin ortas\u0131 yaz\u0131l\u0131r ve "yakla\u015f\u0131k" g\xf6r\xfcn\xfcr. Firmaya gidince tam yerini kaydedebilirsiniz.\n\nHarita hizmetine yaln\u0131z mahalle, il\xe7e ve il ad\u0131 sorulur, firma ad\u0131 g\xf6nderilmez. En \xe7ok '+B.m.eP(d*2/60)+" dakika s\xfcrer.","Bul","Vazge\xe7"),$async$a1K)
+return A.e(A.dZ(a,""+d+" firman\u0131n yakla\u015f\u0131k konumu bulunsun mu?",'Haritaya mahallesinin ortas\u0131 yaz\u0131l\u0131r ve "yakla\u015f\u0131k" g\xf6r\xfcn\xfcr. Firmaya gidince tam yerini kaydedebilirsiniz.\n\nHarita hizmetine yaln\u0131z mahalle, il\xe7e ve il ad\u0131 sorulur, firma ad\u0131 g\xf6nderilmez. En \xe7ok '+B.m.eP(d*2/60)+" dakika s\xfcrer.","Bul","Vazge\xe7",null),$async$a1K)
 case 3:if(!a0){s=1
 break}if(a.e==null){s=1
 break}n=new A.c7(0,$.ac(),t.N8)
@@ -34262,12 +34262,13 @@ m.Mm(A.afR(null,null,null,null,null,B.a6,null,A.O(l,null,null,null,null,null,nul
 return A.q(null,r)
 case 1:return A.p(p.at(-1),r)}})
 return A.r($async$a1z,r)},
-dZ(a,b,c,d,e){var s=0,r=A.t(t.y),q,p
-var $async$dZ=A.o(function(f,g){if(f===1)return A.p(g,r)
-for(;;)switch(s){case 0:p=J
+dZ(a,b,c,d,e,f){var s=0,r=A.t(t.y),q,p,o
+var $async$dZ=A.o(function(g,h){if(g===1)return A.p(h,r)
+for(;;)switch(s){case 0:p=f==null?B.o.cC(d,"Sil"):f
+o=J
 s=3
-return A.e(A.jl(null,null,!0,null,new A.bBW(b,c,d,e),a,null,!0,t.y),$async$dZ)
-case 3:q=p.c(g,!0)
+return A.e(A.jl(null,null,!0,null,new A.bBW(b,c,p||B.o.n(d,"kes"),e,p,d),a,null,!0,t.y),$async$dZ)
+case 3:q=o.c(h,!0)
 s=1
 break
 case 1:return A.q(q,r)}})
@@ -34290,11 +34291,13 @@ W7:function W7(a,b,c){this.c=a
 this.d=b
 this.a=c},
 W8:function W8(){this.c=this.a=null},
-bBW:function bBW(a,b,c,d){var _=this
+bBW:function bBW(a,b,c,d,e,f){var _=this
 _.a=a
 _.b=b
 _.c=c
-_.d=d},
+_.d=d
+_.e=e
+_.f=f},
 bBU:function bBU(a){this.a=a},
 bBV:function bBV(a){this.a=a},
 bCl:function bCl(a,b){this.a=a
@@ -34592,7 +34595,7 @@ if(a.e==null){s=1
 break}n=k>0
 m=n?A.n(k)+' de\u011fi\u015fiklik ya da dosya hen\xfcz OneDrive\'a g\xf6nderilmedi. \u015eimdi \xe7\u0131karsan\u0131z bunlar kaybolur. \xd6nce "\u015eimdi e\u015fitle" deyin.':"Bu taray\u0131c\u0131daki kay\u0131tlar silinir. OneDrive'daki verileriniz durur, yeniden girince geri gelir."
 s=4
-return A.e(A.dZ(a,"\xc7\u0131k\u0131\u015f yap\u0131ls\u0131n m\u0131?",m,n?"Sil ve \xe7\u0131k":"\xc7\u0131k\u0131\u015f yap","Vazge\xe7"),$async$Iw)
+return A.e(A.dZ(a,"\xc7\u0131k\u0131\u015f yap\u0131ls\u0131n m\u0131?",m,n?"Sil ve \xe7\u0131k":"\xc7\u0131k\u0131\u015f yap","Vazge\xe7",null),$async$Iw)
 case 4:if(!c){s=1
 break}n=$.bD.t()
 m=n.Q
@@ -34992,7 +34995,7 @@ break
 case 5:p=n.e
 p=$.d4().bj(p)
 s=8
-return A.e(A.dZ(a,"Yar\u0131m kalan ziyaret var",p+' g\xfcn\xfc ba\u015flayan ziyaret bitirilmemi\u015f. "Yeni ziyaret" derseniz o g\xfcnk\xfc ziyaret, yaz\u0131lanlar\u0131yla bitmi\u015f say\u0131l\u0131r.',"Devam et","Yeni ziyaret"),$async$ok)
+return A.e(A.dZ(a,"Yar\u0131m kalan ziyaret var",p+' g\xfcn\xfc ba\u015flayan ziyaret bitirilmemi\u015f. "Yeni ziyaret" derseniz o g\xfcnk\xfc ziyaret, yaz\u0131lanlar\u0131yla bitmi\u015f say\u0131l\u0131r.',"Devam et","Yeni ziyaret",null),$async$ok)
 case 8:l=d
 s=6
 break
@@ -143140,7 +143143,7 @@ break
 case 3:k=m.c
 k.toString
 s=5
-return A.e(A.dZ(k,i,"Yine de devam edilsin mi?","Devam et","Vazge\xe7"),$async$zr)
+return A.e(A.dZ(k,i,"Yine de devam edilsin mi?","Devam et","Vazge\xe7",null),$async$zr)
 case 5:if(!c||m.c==null){s=1
 break}case 4:m.O(new A.bo5(m))
 p=7
@@ -143425,7 +143428,7 @@ $0(){var s=0,r=A.t(t.H),q=this,p
 var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.a.c
 s=4
-return A.e(A.dZ(q.b,"Dosya silinsin mi?",p.e+u.J,"Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(q.b,"Dosya silinsin mi?",p.e+u.J,"Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
@@ -143438,7 +143441,7 @@ $0(){var s=0,r=A.t(t.H),q=this,p
 var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.a.c
 s=4
-return A.e(A.dZ(q.b,"Dosya silinsin mi?",p.e+u.J,"Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(q.b,"Dosya silinsin mi?",p.e+u.J,"Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
@@ -143503,7 +143506,7 @@ var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.a
 o=q.b
 s=4
-return A.e(A.dZ(p,"Dosya silinsin mi?",o.e+u.J,"Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(p,"Dosya silinsin mi?",o.e+u.J,"Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
@@ -143902,11 +143905,8 @@ this.a.bfb()
 return!0},
 H(a){return this.a.d}}
 A.bBW.prototype={
-$1(a){var s=this,r=null,q=A.O(s.a,r,r,r,r,r,r,r,r),p=A.O(s.b,r,r,r,r,r,r,r,r),o=s.c,n=B.o.cC(o,"Sil"),m=!n,l=!m||B.o.n(o,"kes")
-l=A.cI(l,A.O(s.d,r,r,r,r,r,r,r,r),r,r,new A.bBU(a),r,r)
-m=!m||B.o.n(o,"kes")
-n=o==="Sil"||n?A.aIm(B.qA,r,r,r):r
-return A.jW(A.b([l,A.fj(!m,A.O(o,r,r,r,r,r,r,r,r),new A.bBV(a),n)],t.p),p,r,q)},
+$1(a){var s=this,r=null,q=A.O(s.a,r,r,r,r,r,r,r,r),p=A.O(s.b,r,r,r,r,r,r,r,r),o=s.c,n=A.cI(o,A.O(s.d,r,r,r,r,r,r,r,r),r,r,new A.bBU(a),r,r),m=s.e?A.aIm(B.qA,r,r,r):r
+return A.jW(A.b([n,A.fj(!o,A.O(s.f,r,r,r,r,r,r,r,r),new A.bBV(a),m)],t.p),p,r,q)},
 $S:85}
 A.bBU.prototype={
 $0(){A.aO(this.a,!1).di(!1)
@@ -144207,7 +144207,7 @@ break
 case 8:k=n.c
 k.toString
 s=11
-return A.e(A.dZ(k,"Metin de\u011fi\u015fsin mi?","Kutudaki yaz\u0131n\u0131n yerine kopyalad\u0131\u011f\u0131n\u0131z metin gelecek.","De\u011fi\u015ftir","Vazge\xe7"),$async$CE)
+return A.e(A.dZ(k,"Metin de\u011fi\u015fsin mi?","Kutudaki yaz\u0131n\u0131n yerine kopyalad\u0131\u011f\u0131n\u0131z metin gelecek.","De\u011fi\u015ftir","Vazge\xe7",null),$async$CE)
 case 11:k=!b
 s=9
 break
@@ -144485,7 +144485,7 @@ var $async$HD=A.o(function(b,c){if(b===1)return A.p(c,r)
 for(;;)switch(s){case 0:o=p.c
 o.toString
 s=3
-return A.e(A.dZ(o,"Ses notu silinsin mi?","Kay\u0131t OneDrive'dan da kald\u0131r\u0131l\u0131r.","Sil","Vazge\xe7"),$async$HD)
+return A.e(A.dZ(o,"Ses notu silinsin mi?","Kay\u0131t OneDrive'dan da kald\u0131r\u0131l\u0131r.","Sil","Vazge\xe7",null),$async$HD)
 case 3:if(!c){s=1
 break}o=a.a
 if(p.w===o)p.gFT().Jl()
@@ -144695,7 +144695,7 @@ aMQ(a,b){var s=0,r=A.t(t.H),q,p,o
 var $async$BL=A.o(function(c,d){if(c===1)return A.p(d,r)
 for(;;)switch(s){case 0:o=b.b
 s=3
-return A.e(A.dZ(a,"Son aktar\u0131m geri al\u0131ns\u0131n m\u0131?","Aktar\u0131mla gelen "+A.bA(o.h(0,"yeni"))+" yeni firma silinir, "+A.bA(o.h(0,"dolan"))+" kay\u0131tl\u0131 firmaya eklenen bilgiler \xe7\u0131kar\u0131l\u0131r. Aktar\u0131mdan sonra sizin yazd\u0131klar\u0131n\u0131za dokunulmaz.","Geri al","Vazge\xe7"),$async$BL)
+return A.e(A.dZ(a,"Son aktar\u0131m geri al\u0131ns\u0131n m\u0131?","Aktar\u0131mla gelen "+A.bA(o.h(0,"yeni"))+" yeni firma silinir, "+A.bA(o.h(0,"dolan"))+" kay\u0131tl\u0131 firmaya eklenen bilgiler \xe7\u0131kar\u0131l\u0131r. Aktar\u0131mdan sonra sizin yazd\u0131klar\u0131n\u0131za dokunulmaz.","Geri al","Vazge\xe7",null),$async$BL)
 case 3:if(!d){s=1
 break}s=4
 return A.e(b.B4(),$async$BL)
@@ -145498,7 +145498,7 @@ $0(){var s=0,r=A.t(t.H),q=this,p
 var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.b
 s=4
-return A.e(A.dZ(p,"Belge silinsin mi?","Yaln\u0131zca bu belge ve dosyalar\u0131 silinir: t\xfcm cihazlar\u0131n\u0131zdan, OneDrive'daki ar\u015fivden ve varsa ofis klas\xf6r\xfcndeki kopyas\u0131ndan. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(p,"Belge silinsin mi?","Yaln\u0131zca bu belge ve dosyalar\u0131 silinir: t\xfcm cihazlar\u0131n\u0131zdan, OneDrive'daki ar\u015fivden ve varsa ofis klas\xf6r\xfcndeki kopyas\u0131ndan. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
@@ -146089,7 +146089,7 @@ break}m=p.c
 m.toString
 o=$.d4().bj(l)
 s=5
-return A.e(A.dZ(m,"Bu ay teslimden \xf6nce","Defterin teslim tarihi "+o+". Daha \xf6nce teslim ettiyseniz tarihi d\xfczeltin, aylar ona g\xf6re a\xe7\u0131l\u0131r.","Tarihi d\xfczelt","Vazge\xe7"),$async$H_)
+return A.e(A.dZ(m,"Bu ay teslimden \xf6nce","Defterin teslim tarihi "+o+". Daha \xf6nce teslim ettiyseniz tarihi d\xfczeltin, aylar ona g\xf6re a\xe7\u0131l\u0131r.","Tarihi d\xfczelt","Vazge\xe7",null),$async$H_)
 case 5:s=b?3:4
 break
 case 3:s=6
@@ -146435,7 +146435,7 @@ break
 case 3:o=p.c
 o.toString
 s=6
-return A.e(A.dZ(o,"Yazd\u0131klar\u0131n\u0131z kaydedilmesin mi?","Bu sayfada girdi\u011finiz bilgiler kaybolur, ziyaret ba\u015flar.","Kaydetmeden ge\xe7","Vazge\xe7"),$async$PA)
+return A.e(A.dZ(o,"Yazd\u0131klar\u0131n\u0131z kaydedilmesin mi?","Bu sayfada girdi\u011finiz bilgiler kaybolur, ziyaret ba\u015flar.","Kaydetmeden ge\xe7","Vazge\xe7",null),$async$PA)
 case 6:o=!b
 s=4
 break
@@ -146452,7 +146452,7 @@ break
 case 2:p=q.c
 p.toString
 s=5
-return A.e(A.dZ(p,"Yazd\u0131klar\u0131n\u0131z kaydedilmesin mi?","Bu sayfada girdi\u011finiz bilgiler kaybolur.","Kaydetmeden \xe7\u0131k","Vazge\xe7"),$async$NY)
+return A.e(A.dZ(p,"Yazd\u0131klar\u0131n\u0131z kaydedilmesin mi?","Bu sayfada girdi\u011finiz bilgiler kaybolur.","Kaydetmeden \xe7\u0131k","Vazge\xe7",null),$async$NY)
 case 5:p=b
 s=3
 break
@@ -146831,7 +146831,7 @@ break
 case 6:p=q.b
 o=q.a
 s=10
-return A.e(A.dZ(p,"Firma silinsin mi?",o.b+" i\xe7in her \u015fey silinir:\n\n\u2022 Uygulamadaki evrak, ziyaret, eksiklik ve foto\u011fraf kay\u0131tlar\u0131 (t\xfcm cihazlar\u0131n\u0131zdan)\n\u2022 OneDrive'daki ar\u015fiv klas\xf6r\xfc, elle koyduklar\u0131n\u0131z dahil\n\u2022 \""+$.N8+'" i\xe7indeki kopyalar\u0131\n\nUygulamadaki kay\u0131tlar: 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz. Elle koyduklar\u0131n\u0131z OneDrive geri d\xf6n\xfc\u015f\xfcm kutusuna gider. Evraklar\u0131 korumak i\xe7in silmek yerine "Pasif yap" se\xe7in.',"Sil","Vazge\xe7"),$async$$1)
+return A.e(A.dZ(p,"Firma silinsin mi?",o.b+" i\xe7in her \u015fey silinir:\n\n\u2022 Uygulamadaki evrak, ziyaret, eksiklik ve foto\u011fraf kay\u0131tlar\u0131 (t\xfcm cihazlar\u0131n\u0131zdan)\n\u2022 OneDrive'daki ar\u015fiv klas\xf6r\xfc, elle koyduklar\u0131n\u0131z dahil\n\u2022 \""+$.N8+'" i\xe7indeki kopyalar\u0131\n\nUygulamadaki kay\u0131tlar: 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz. Elle koyduklar\u0131n\u0131z OneDrive geri d\xf6n\xfc\u015f\xfcm kutusuna gider. Evraklar\u0131 korumak i\xe7in silmek yerine "Pasif yap" se\xe7in.',"Sil","Vazge\xe7",null),$async$$1)
 case 10:s=c?8:9
 break
 case 8:s=11
@@ -147343,7 +147343,7 @@ break
 case 2:p=q.c
 p.toString
 s=5
-return A.e(A.dZ(p,"Kaydedilmemi\u015f de\u011fi\u015fiklikler var","Kaydetmeden \xe7\u0131k\u0131ls\u0131n m\u0131? Yapt\u0131\u011f\u0131n\u0131z de\u011fi\u015fiklikler kaybolur.","Kaydetmeden \xe7\u0131k","Vazge\xe7"),$async$Na)
+return A.e(A.dZ(p,"Kaydedilmemi\u015f de\u011fi\u015fiklikler var","Kaydetmeden \xe7\u0131k\u0131ls\u0131n m\u0131? Yapt\u0131\u011f\u0131n\u0131z de\u011fi\u015fiklikler kaybolur.","Kaydetmeden \xe7\u0131k","Vazge\xe7",null),$async$Na)
 case 5:p=b
 s=3
 break
@@ -147380,7 +147380,7 @@ k.toString
 j=l.b
 i=l.dx?"":" pasif"
 s=5
-return A.e(A.dZ(k,"Bu firma zaten kay\u0131tl\u0131",'"'+j+'" ad\u0131nda'+i+" bir firman\u0131z var. Ayn\u0131 adla ikinci bir firma a\xe7\u0131ls\u0131n m\u0131?","Yine de kaydet","Vazge\xe7"),$async$Gt)
+return A.e(A.dZ(k,"Bu firma zaten kay\u0131tl\u0131",'"'+j+'" ad\u0131nda'+i+" bir firman\u0131z var. Ayn\u0131 adla ikinci bir firma a\xe7\u0131ls\u0131n m\u0131?","Yine de kaydet","Vazge\xe7",null),$async$Gt)
 case 5:if(!b||p.c==null){s=1
 break}case 4:k=p.gdv()
 k.b=B.o.aA(n.a.a)
@@ -148587,7 +148587,7 @@ if(j.length===0)j=a.b
 l=n.c
 l.toString
 s=3
-return A.e(A.dZ(l,"\u0130zin kald\u0131r\u0131ls\u0131n m\u0131?",j+" art\u0131k \u0130SG Pusula'y\u0131 kullanamaz. Uygulamas\u0131 a\xe7\u0131ksa en ge\xe7 bir saat i\xe7inde kapan\u0131r. Kendi OneDrive'\u0131ndaki kay\u0131tlar\u0131 durur. Buradaki bilgisi ve \xf6nerileri 30 g\xfcn i\xe7inde silinir.","\u0130zni kald\u0131r","Vazge\xe7"),$async$GZ)
+return A.e(A.dZ(l,"\u0130zin kald\u0131r\u0131ls\u0131n m\u0131?",j+" art\u0131k \u0130SG Pusula'y\u0131 kullanamaz. Uygulamas\u0131 a\xe7\u0131ksa en ge\xe7 bir saat i\xe7inde kapan\u0131r. Kendi OneDrive'\u0131ndaki kay\u0131tlar\u0131 durur. Buradaki bilgisi ve \xf6nerileri 30 g\xfcn i\xe7inde silinir.","\u0130zni kald\u0131r","Vazge\xe7",!0),$async$GZ)
 case 3:if(!c){s=1
 break}p=5
 s=8
@@ -148618,7 +148618,7 @@ if(j.length===0)j=a.b
 l=n.c
 l.toString
 s=3
-return A.e(A.dZ(l,"Bilgileri silinsin mi?",j+" i\xe7in sunucuda duran ad, e-posta, son giri\u015f ve yazd\u0131\u011f\u0131 \xf6neriler hemen silinir, geri gelmez. Art\u0131k giremez. Kendi OneDrive'\u0131ndaki firmalar\u0131 ve evraklar\u0131 durur.","Bilgilerini sil","Vazge\xe7"),$async$HI)
+return A.e(A.dZ(l,"Bilgileri silinsin mi?",j+" i\xe7in sunucuda duran ad, e-posta, son giri\u015f ve yazd\u0131\u011f\u0131 \xf6neriler hemen silinir, geri gelmez. Art\u0131k giremez. Kendi OneDrive'\u0131ndaki firmalar\u0131 ve evraklar\u0131 durur.","Bilgilerini sil","Vazge\xe7",!0),$async$HI)
 case 3:if(!c){s=1
 break}p=5
 s=8
@@ -148652,7 +148652,7 @@ break
 case 3:l=n.c
 l.toString
 s=6
-return A.e(A.dZ(l,"\u0130stek reddedilsin mi?",a.b+' giremez, 30 g\xfcn yeniden istek g\xf6nderemez. Sonra bilgisi silinir. Fikriniz de\u011fi\u015firse "Ki\u015fi ekle" ile kendiniz eklersiniz.',"Reddet","Vazge\xe7"),$async$Ca)
+return A.e(A.dZ(l,"\u0130stek reddedilsin mi?",a.b+' giremez, 30 g\xfcn yeniden istek g\xf6nderemez. Sonra bilgisi silinir. Fikriniz de\u011fi\u015firse "Ki\u015fi ekle" ile kendiniz eklersiniz.',"Reddet","Vazge\xe7",null),$async$Ca)
 case 6:l=!d
 s=4
 break
@@ -148824,7 +148824,7 @@ GB(a){return this.aMR(a)},
 aMR(a){var s=0,r=A.t(t.H),q
 var $async$GB=A.o(function(b,c){if(b===1)return A.p(c,r)
 for(;;)switch(s){case 0:s=3
-return A.e(A.dZ(a,"KDV de\u011fi\u015fikli\u011fi geri al\u0131ns\u0131n m\u0131?","Oranlar \xf6nceki h\xe2line d\xf6ner. Sonradan elle de\u011fi\u015ftirdi\u011finiz fiyatlara dokunulmaz.","Geri al","Vazge\xe7"),$async$GB)
+return A.e(A.dZ(a,"KDV de\u011fi\u015fikli\u011fi geri al\u0131ns\u0131n m\u0131?","Oranlar \xf6nceki h\xe2line d\xf6ner. Sonradan elle de\u011fi\u015ftirdi\u011finiz fiyatlara dokunulmaz.","Geri al","Vazge\xe7",null),$async$GB)
 case 3:if(!c){s=1
 break}s=4
 return A.e(A.Ie($.A.t()),$async$GB)
@@ -149262,7 +149262,7 @@ B.h.P(b,f)}l=b
 b=m.c
 b.toString
 s=3
-return A.e(A.dZ(b,"Geri getirilsin mi?",new A.e0(new A.a3(e,d,c.i("a3<1>")),new A.bwv(),c.i("e0<1,i>")).aN(0,", ")+" i\xe7in "+J.bg(l)+" kay\u0131t yedekteki haline d\xf6necek.","Geri getir","Vazge\xe7"),$async$rm)
+return A.e(A.dZ(b,"Geri getirilsin mi?",new A.e0(new A.a3(e,d,c.i("a3<1>")),new A.bwv(),c.i("e0<1,i>")).aN(0,", ")+" i\xe7in "+J.bg(l)+" kay\u0131t yedekteki haline d\xf6necek.","Geri getir","Vazge\xe7",null),$async$rm)
 case 3:if(!a1||m.c==null){s=1
 break}m.O(new A.bww(m))
 p=4
@@ -149536,7 +149536,7 @@ break
 case 3:l=n.c
 l.toString
 s=6
-return A.e(A.dZ(l,"S\u0131ra yeniden dizilsin mi?","Elle yapt\u0131\u011f\u0131n\u0131z s\u0131ra silinir, firmalar bulundu\u011funuz yerden ba\u015flayarak yak\u0131ndan uza\u011fa dizilir.","Yeniden diz","Vazge\xe7"),$async$BO)
+return A.e(A.dZ(l,"S\u0131ra yeniden dizilsin mi?","Elle yapt\u0131\u011f\u0131n\u0131z s\u0131ra silinir, firmalar bulundu\u011funuz yerden ba\u015flayarak yak\u0131ndan uza\u011fa dizilir.","Yeniden diz","Vazge\xe7",null),$async$BO)
 case 6:l=!b
 s=4
 break
@@ -149691,7 +149691,7 @@ var $async$GJ=A.o(function(b,c){if(b===1)return A.p(c,r)
 for(;;)switch(s){case 0:p=q.c
 p.toString
 s=4
-return A.e(A.dZ(p,"Gruptan \xe7\u0131kar\u0131ls\u0131n m\u0131?",a.b+" ziyaret s\u0131ras\u0131na d\xf6ner, takvimdeki g\xfcnleri silinir. Firma ve yap\u0131lm\u0131\u015f ziyaretleri silinmez.","\xc7\u0131kar","Vazge\xe7"),$async$GJ)
+return A.e(A.dZ(p,"Gruptan \xe7\u0131kar\u0131ls\u0131n m\u0131?",a.b+" ziyaret s\u0131ras\u0131na d\xf6ner, takvimdeki g\xfcnleri silinir. Firma ve yap\u0131lm\u0131\u015f ziyaretleri silinmez.","\xc7\u0131kar","Vazge\xe7",null),$async$GJ)
 case 4:s=c?2:3
 break
 case 2:s=5
@@ -149704,7 +149704,7 @@ var $async$HO=A.o(function(b,c){if(b===1)return A.p(c,r)
 for(;;)switch(s){case 0:p=q.c
 p.toString
 s=4
-return A.e(A.dZ(p,a.b+" grubu silinsin mi?","Gruptaki firmalar ziyaret s\u0131ras\u0131na d\xf6ner, takvimdeki g\xfcnleri silinir. Firmalar ve yap\u0131lm\u0131\u015f ziyaretleri silinmez. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7"),$async$HO)
+return A.e(A.dZ(p,a.b+" grubu silinsin mi?","Gruptaki firmalar ziyaret s\u0131ras\u0131na d\xf6ner, takvimdeki g\xfcnleri silinir. Firmalar ve yap\u0131lm\u0131\u015f ziyaretleri silinmez. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7",null),$async$HO)
 case 4:s=c?2:3
 break
 case 2:s=5
@@ -150138,7 +150138,7 @@ $0(){var s=0,r=A.t(t.H),q=this,p
 var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.b
 s=4
-return A.e(A.dZ(p,"Uygunsuzluk silinsin mi?",'Kay\u0131t ve foto\u011fraflar\u0131 silinir. Giderildiyse silmek yerine "Giderildi" olarak i\u015faretleyin. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.',"Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(p,"Uygunsuzluk silinsin mi?",'Kay\u0131t ve foto\u011fraflar\u0131 silinir. Giderildiyse silmek yerine "Giderildi" olarak i\u015faretleyin. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.',"Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
@@ -150546,7 +150546,7 @@ break
 case 5:l=n.c
 l.toString
 s=7
-return A.e(A.dZ(l,"A\xe7\u0131k sayfan\u0131z var","\u015eimdi yenilerseniz kaydetmedi\u011finiz yaz\u0131lar ve eklenmesi bitmemi\u015f dosyalar kaybolur. \xd6nce kaydedip sayfay\u0131 kapat\u0131n.","Yine de yenile","Vazge\xe7"),$async$wt)
+return A.e(A.dZ(l,"A\xe7\u0131k sayfan\u0131z var","\u015eimdi yenilerseniz kaydetmedi\u011finiz yaz\u0131lar ve eklenmesi bitmemi\u015f dosyalar kaybolur. \xd6nce kaydedip sayfay\u0131 kapat\u0131n.","Yine de yenile","Vazge\xe7",null),$async$wt)
 case 7:l=!c
 case 6:case 4:if(l){s=1
 break}if(n.c==null||n.f){s=1
@@ -150704,7 +150704,7 @@ s=p}for(;;)switch(s){case 0:j=new A.l4($.A.t(),n.e).ga6W().length
 i=n.c
 i.toString
 s=3
-return A.e(A.dZ(i,""+j+" firmaya teklif haz\u0131rlans\u0131n m\u0131?","Her firman\u0131n \u015fu anki fiyat\u0131na %"+A.DF(a)+" eklenir. Ge\xe7erli fiyatlar de\u011fi\u015fmez; "+n.e+' fiyat\u0131 siz "Onayland\u0131"ya bas\u0131nca ge\xe7er. Elle de\u011fi\u015ftirdi\u011finiz ve onaylad\u0131\u011f\u0131n\u0131z teklifler ayn\u0131 kal\u0131r.',"Haz\u0131rla","Vazge\xe7"),$async$GR)
+return A.e(A.dZ(i,""+j+" firmaya teklif haz\u0131rlans\u0131n m\u0131?","Her firman\u0131n \u015fu anki fiyat\u0131na %"+A.DF(a)+" eklenir. Ge\xe7erli fiyatlar de\u011fi\u015fmez; "+n.e+' fiyat\u0131 siz "Onayland\u0131"ya bas\u0131nca ge\xe7er. Elle de\u011fi\u015ftirdi\u011finiz ve onaylad\u0131\u011f\u0131n\u0131z teklifler ayn\u0131 kal\u0131r.',"Haz\u0131rla","Vazge\xe7",null),$async$GR)
 case 3:if(!c){s=1
 break}if(n.c==null){s=1
 break}n.O(new A.bwV(n))
@@ -150740,7 +150740,7 @@ k=g.length
 j=n.e
 i=f>0?" ("+f+" tanesini elle de\u011fi\u015ftirmi\u015ftiniz)":""
 s=3
-return A.e(A.dZ(e,""+k+" firman\u0131n teklifi geri al\u0131ns\u0131n m\u0131?",""+j+" i\xe7in haz\u0131rlanan, onaylanmam\u0131\u015f teklifler silinir"+i+". Firmalar\u0131n \u015fu anki fiyatlar\u0131 ve onaylad\u0131\u011f\u0131n\u0131z teklifler de\u011fi\u015fmez.","Geri al","Vazge\xe7"),$async$GS)
+return A.e(A.dZ(e,""+k+" firman\u0131n teklifi geri al\u0131ns\u0131n m\u0131?",""+j+" i\xe7in haz\u0131rlanan, onaylanmam\u0131\u015f teklifler silinir"+i+". Firmalar\u0131n \u015fu anki fiyatlar\u0131 ve onaylad\u0131\u011f\u0131n\u0131z teklifler de\u011fi\u015fmez.","Geri al","Vazge\xe7",null),$async$GS)
 case 3:if(!b){s=1
 break}if(n.c==null){s=1
 break}n.O(new A.bwY(n))
@@ -150772,7 +150772,7 @@ var $async$HR=A.o(function(c,d){if(c===1)return A.p(d,r)
 for(;;)switch(s){case 0:p=q.c
 p.toString
 s=4
-return A.e(A.dZ(p,"Teklif geri al\u0131ns\u0131n m\u0131?",a.b+" i\xe7in haz\u0131rlanan "+q.e+" teklifi silinir. \u015eu anki fiyat\u0131 de\u011fi\u015fmez.","Geri al","Vazge\xe7"),$async$HR)
+return A.e(A.dZ(p,"Teklif geri al\u0131ns\u0131n m\u0131?",a.b+" i\xe7in haz\u0131rlanan "+q.e+" teklifi silinir. \u015eu anki fiyat\u0131 de\u011fi\u015fmez.","Geri al","Vazge\xe7",null),$async$HR)
 case 4:s=d?2:3
 break
 case 2:s=5
@@ -150807,7 +150807,7 @@ var $async$Hf=A.o(function(c,d){if(c===1){o.push(d)
 s=p}for(;;)switch(s){case 0:i=n.c
 i.toString
 s=3
-return A.e(A.dZ(i,a.b+" teklifi kabul etti mi?",A.DB(new A.l4($.A.t(),n.e).a3l(a,b),a.d).a+"\n\n01.01."+n.e+" tarihinden itibaren ge\xe7erli olur.","Onayland\u0131","Vazge\xe7"),$async$Hf)
+return A.e(A.dZ(i,a.b+" teklifi kabul etti mi?",A.DB(new A.l4($.A.t(),n.e).a3l(a,b),a.d).a+"\n\n01.01."+n.e+" tarihinden itibaren ge\xe7erli olur.","Onayland\u0131","Vazge\xe7",null),$async$Hf)
 case 3:if(!d){s=1
 break}p=5
 i=$.A.t()
@@ -150838,7 +150838,7 @@ var $async$Ia=A.o(function(c,d){if(c===1)return A.p(d,r)
 for(;;)switch(s){case 0:m=p.c
 m.toString
 s=3
-return A.e(A.dZ(m,"Onay geri al\u0131ns\u0131n m\u0131?",a.b+" i\xe7in eklenen "+p.e+" fiyat\u0131 \xe7\u0131kar\u0131l\u0131r, teklif yeniden bekler.","Geri al","Vazge\xe7"),$async$Ia)
+return A.e(A.dZ(m,"Onay geri al\u0131ns\u0131n m\u0131?",a.b+" i\xe7in eklenen "+p.e+" fiyat\u0131 \xe7\u0131kar\u0131l\u0131r, teklif yeniden bekler.","Geri al","Vazge\xe7",null),$async$Ia)
 case 3:if(!d){s=1
 break}m=$.A.t()
 o=p.e
@@ -151697,7 +151697,7 @@ $0(){var s=0,r=A.t(t.H),q=this,p
 var $async$$0=A.o(function(a,b){if(a===1)return A.p(b,r)
 for(;;)switch(s){case 0:p=q.b
 s=4
-return A.e(A.dZ(p,"Ziyaret silinsin mi?","Ziyaret notlar\u0131, ses kay\u0131tlar\u0131 ve foto\u011fraflar\u0131 silinir. Bu ziyarette tespit edilen uygunsuzluklar kal\u0131r. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7"),$async$$0)
+return A.e(A.dZ(p,"Ziyaret silinsin mi?","Ziyaret notlar\u0131, ses kay\u0131tlar\u0131 ve foto\u011fraflar\u0131 silinir. Bu ziyarette tespit edilen uygunsuzluklar kal\u0131r. 30 g\xfcn boyunca Ayarlar > Silinenler sayfas\u0131ndan geri getirebilirsiniz.","Sil","Vazge\xe7",null),$async$$0)
 case 4:s=b?2:3
 break
 case 2:s=5
