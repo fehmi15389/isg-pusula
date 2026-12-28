@@ -5,6 +5,22 @@ window.addEventListener('flutter-first-frame', function () {
   document.getElementById('yukleniyor')?.remove();
 });
 
+if (/Android/.test(navigator.userAgent)) {
+  // Android'de ana ekrana uygulama olarak yüklenir. iPhone'da ana ekrana
+  // eklenen uygulamanın deposu Safari'den ayrıdır ve Microsoft girişi oradan
+  // dönemeyebilir; onun için asıl manifest "browser" kalır.
+  document.querySelector('link[rel="manifest"]').href = 'manifest-android.json';
+
+  // Yazı kutusunun simgesine ya da kenarına dokununca tarayıcı odağı kutudan
+  // alıp geri veriyor, klavye ilk dokunuşta açılmıyordu. Odağı uygulama yönetir.
+  window.addEventListener('mousedown', function (e) {
+    var a = document.activeElement;
+    if (a && a !== e.target && a.classList.contains('flt-text-editing')) {
+      e.preventDefault();
+    }
+  }, true);
+}
+
 // Sayfa internet yokken de açılsın. Yüklemeyi yavaşlatmamak için ilk çizimden
 // sonra kaydedilir.
 if ('serviceWorker' in navigator) {
